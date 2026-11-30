@@ -60,24 +60,63 @@
 //         document.body.style.backgroundColor =`rgb(${a}, ${b}, ${c})`
 // }
 // }
-let form = document.getElementById("form");
-let nam = document.getElementById("name")
-let age = document.getElementById("age")
-console.log(form)
-form.addEventListener("submit",submitted)
-let c = document.getElementById("cont");
-function submitted(e) {
-    e.preventDefault();
-    let a = nam.value
-    let b = age.value
-    console.log(a)
-    console.log(b);
+// let form = document.getElementById("form");
+// let nam = document.getElementById("name")
+// let age = document.getElementById("age")
+// console.log(form)
+// form.addEventListener("submit",submitted)
+// let c = document.getElementById("cont");
+// function submitted(e) {
+//     e.preventDefault();
+//     let a = nam.value
+//     let b = age.value
+//     console.log(a)
+//     console.log(b);
 
-    c.innerHTML = `<p> name is ${a} </p> 
-    <p> age is ${b} </p>`
+//     c.innerHTML = `<p> name is ${a} </p> 
+//     <p> age is ${b} </p>`
+// }
+
+// nam.addEventListener("input",inputHandler)
+// function inputHandler(e){
+//     c.innerHTML=`<p> ${e.target.value}</p>`
+// }
+// let a=document.createElement("h1")
+// console.log(a)
+// a.textContent="welcome to dom class"
+
+
+// let b =document.getElementsByClassName("m")
+// console.log(b[0])
+// b[0].appendChild(a)
+
+
+// let cs=document.createElement("p")
+// console.log(a)
+// cs.textContent="lorem lorem"
+// let d=document.getElementsByClassName("n")
+// console.log(d[0])
+// d[0].appendChild(cs)
+
+// let e=document.getElementsByClassName("m")
+// b[0].append(cs,a)
+
+
+
+let a = 0;
+
+let h1 = document.getElementById("h1");
+let inc = document.getElementById("inc");
+let dec = document.getElementById("dec");
+
+inc.addEventListener("click", incFunc);
+function incFunc() {
+    a++;
+    h1.textContent = `${a}`;
 }
 
-nam.addEventListener("input",inputHandler)
-function inputHandler(e){
-    c.innerHTML=`<p> ${e.target.value}</p>`
+dec.addEventListener("click", decFunc);
+function decFunc() {
+    a--;
+    h1.textContent = `${a}`;
 }

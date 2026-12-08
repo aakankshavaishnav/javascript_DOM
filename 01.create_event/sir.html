@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="sir.js" defer></script>
+    <style>
+        #board {
+            display: grid;
+            grid-template-columns: repeat(3, 80px);
+            gap: 5px;
+            justify-content: center;
+        }
+
+        .cell {
+            height: 80px;
+            background-color:rgb(224, 232, 160);
+        }
+    </style>
+</head>
+
+<body>
+    <h1 style="color: rgb(236, 151, 231);">Tic Tac Toe</h1>
+    <div id="board">
+        <button class="cell"></button>
+        <button class="cell"></button>
+        <button class="cell"></button>
+
+        <button class="cell"></button>
+        <button class="cell"></button>
+        <button class="cell"></button>
+
+        <button class="cell"></button>
+        <button class="cell"></button>
+        <button class="cell"></button>
+    </div>
+
+    <button id="reset">RESET GAME</button>
+</body>
+
+</html>

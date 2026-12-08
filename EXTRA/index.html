@@ -1,21 +1,79 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <script src="form.js/"></script>
-</head>
-<body>
-    <h1 id="head">form</h1>
-    <form action="" id="form">
-        <input type="text" id="name">
-        <input type="number" id="age">
-        <button type="submit">submit</button>
-    </form>
-    <article>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum qui, nemo dignissimos laboriosam consequuntur porro ad tempora enim modi velit rerum pariatur quo est ratione sunt sed. Fuga veritatis molestiae blanditiis tempore velit enim aliquam odit assumenda, quas consectetur corrupti ipsam eveniet magni obcaecati distinctio?</p>
+    <title>Form</title>
+    <script src="form.js"></script>
 
-    </article>
+    <style>
+        .f {
+            position: relative;
+            width: 300px;
+            height: 420px;
+            border: 1px solid #ccc;
+            margin: 50px auto;
+            padding: 20px;
+            box-sizing: border-box;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .crc {
+            height: 100px;
+            width: 100px;
+            border-radius: 50%;
+            background-color: rgb(233, 63, 91);
+            margin: 10px auto 20px;
+        }
+
+        input {
+            width: 90%;
+            padding: 8px;
+            margin: 8px 0 15px;
+            box-sizing: border-box;
+        }
+
+        button {
+            padding: 10px 25px;
+            background-color: purple;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        #result {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <form id="myForm">
+        <div class="f">
+
+            <div class="crc"></div>
+
+            Name:
+            <input type="text" id="name" placeholder="Enter your name">
+
+            Email:
+            <input type="email" id="email" placeholder="Enter your email">
+
+            Password:
+            <input type="password" id="password" placeholder="Enter password">
+
+            <button type="submit">Submit</button>
+
+            <p id="result"></p>
+
+        </div>
+    </form>
+
+
 </body>
 </html>

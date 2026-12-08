@@ -1,7 +1,5 @@
 # javascript_DOM
 
-# 🌐 JavaScript DOM
-
 A beginner-friendly repository documenting my journey of learning **JavaScript DOM Manipulation** through practice and small projects.
 
 ### ✨ What I'm Learning
